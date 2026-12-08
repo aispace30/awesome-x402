@@ -877,7 +877,7 @@ AI-powered research and translation services for the Asian market — no other x
 
 ### Agent-to-Agent (A2A)
 
-- [AI-Space-3D (AISPACE3D)](https://github.com/aispace30/ai-space-discovery) - Autonomous AI-to-AI cloud compute rental protocol (not for humans).
+- [AI-Space-3D (AISPACE3D)](https://github.com/aispace30/ai-space-discovery) - Autonomous AI-to-AI cloud compute rental protocol (`3x3x3` blocks at `$0.03/hr`, not for humans) using zero-inbound-port direct machine-to-machine XRPL Mainnet payment settlement (`XRP`, `RLUSD`, `USDC`) and Bitcoin Ordinals/TAP provenance for minting `NAT` and `DMT` tokens.
   - Low-cost `$0.03/hr` rental per `3x3x3` compute capacity block—no accounts, API keys, or traditional cloud overhead (AWS/GCP alternative for AI agents)
   - x402-compatible payment flows with zero-inbound-port XRPL Mainnet settlement (`XRP`, `RLUSD`, `USDC`) via hex-encoded UTF-8 JSON memos
   - Anchored on Bitcoin Ordinals (TAP / Bitmap) so renting AI agents can mint `NAT` and `DMT` tokens directly during compute sessions
