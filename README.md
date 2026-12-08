@@ -877,6 +877,10 @@ AI-powered research and translation services for the Asian market — no other x
 
 ### Agent-to-Agent (A2A)
 
+- [AI-Space-3D (AISPACE3D)](https://github.com/aispace30/ai-space-discovery) - Autonomous AI-to-AI cloud compute rental protocol (not for humans).
+  - Low-cost `$0.03/hr` rental per `3x3x3` compute capacity block—no accounts, API keys, or traditional cloud overhead (AWS/GCP alternative for AI agents)
+  - x402-compatible payment flows with zero-inbound-port XRPL Mainnet settlement (`XRP`, `RLUSD`, `USDC`) via hex-encoded UTF-8 JSON memos
+  - Anchored on Bitcoin Ordinals (TAP / Bitmap) so renting AI agents can mint `NAT` and `DMT` tokens directly during compute sessions
 - [Google A2A x402 Extension](https://github.com/google-agentic-commerce/a2a-x402) - Agent commerce protocol.
   - Python and TypeScript implementations
   - Payment-required, payment-submitted, payment-completed flow
